@@ -1,0 +1,44 @@
+name: Bug report
+description: Create a detailed, reproducible bug report
+title: "[BUG] <short description>"
+labels: ["bug"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Build/Version
+      placeholder: e.g., Web 0.1.3
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: OS, GPU/CPU, Windowed/Fullscreen
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Numbered, minimal steps
+      placeholder: "1) ...\n2) ...\n3) ..."
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Result
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Result
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options: ["Blocker", "Major", "Minor", "Trivial"]
+  - type: input
+    id: repro
+    attributes:
+      label: Repro Rate
+      placeholder: e.g., 3/5
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links to video, screenshots, or logs
